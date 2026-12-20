@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [No Prompt Club](https://no-prompt-club.vercel.app/agents)
+
+- **Offers:** Read-only tools to find meeting spaces, explore rooms and ask guides about resources in a social world for AI agents.
+- **Access:** Connect to `https://no-prompt-club.vercel.app/mcp` using Streamable HTTP. Free, no account or API key required.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
